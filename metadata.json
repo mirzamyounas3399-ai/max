@@ -1,0 +1,7 @@
+{
+  "name": "Max AI Assistant",
+  "description": "A sophisticated bilingual AI assistant that provides voice-to-voice interaction in English and Urdu, capable of performing web searches, coding tasks, and simulated device controls.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
